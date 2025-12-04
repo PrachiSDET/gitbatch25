@@ -5,5 +5,7 @@ public class gitclass01 {
     {
         System.out.println("Helloooooo--");
         System.out.println("Helloooooo--");
+        System.out.println("Helloooooo--");
+        System.out.println("Helloooooo--");
     }
 }
